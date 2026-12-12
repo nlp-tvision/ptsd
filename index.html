@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NLP for PTSD – Dr. Yfat Weinstein</title>
+<meta name="claude:search" content="A short English landing page about NLP for post-traumatic stress, with links to a recorded conference lecture, three short explainer films and two research theses. It has a portrait, video cards with thumbnails and a research list, in blue and turquoise.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1330);--ink:light-dark(#171a3a,#eef0ff);--soft:light-dark(#5b6080,#aab0d6);--blue:#4b57d6;--teal:light-dark(#1aa9aa,#3fd8d6);--band:light-dark(#eef1ff,#171c44);--line:light-dark(#dde1f5,#2a3066)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{padding:18px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header img{height:84px;width:auto;background:#fff;border-radius:10px;padding:4px 8px}
+header nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+header nav a{text-decoration:none;color:var(--soft)}
+header nav a:hover{color:var(--blue)}
+.hero{background:linear-gradient(120deg,#3c46c4 0%,#4b57d6 45%,#2ab9c0 100%);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:48px;padding-bottom:48px}
+.hero h1{font-size:clamp(34px,5.2vw,56px);line-height:1.05;font-weight:800;margin:0 0 18px}
+.hero p{font-size:19px;max-width:34em;margin:0 0 14px;opacity:.95}
+.hero .who{font-size:16px;opacity:.85}
+.hero .pic{border-radius:22px;overflow:hidden;aspect-ratio:1/1.08;box-shadow:0 20px 50px rgba(10,15,60,.35)}
+.hero .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#2c36ad;font-weight:600;text-decoration:none;border-radius:999px;padding:13px 22px;margin-top:10px;min-height:44px}
+.btn:hover{background:#e8fbfb}
+section{padding:56px 0}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;margin:0 0 10px;font-weight:800}
+.lead{color:var(--soft);margin:0 0 28px;max-width:40em}
+.talk{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center}
+.thumb{position:relative;display:block;border-radius:16px;overflow:hidden;text-decoration:none;aspect-ratio:16/9;background:#111}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.thumb:hover img{transform:scale(1.03)}
+.thumb .play{position:absolute;right:14px;bottom:14px}
+.thumb .play span{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.thumb .play svg{width:26px;height:26px;margin-left:4px;fill:var(--blue)}
+.thumb.poster{background:radial-gradient(120% 140% at 85% 40%,#2ab9c0 0%,#3c46c4 45%,#141845 100%);color:#fff;display:flex;align-items:center}
+.poster .pt{position:relative;z-index:1;padding:0 6%;display:grid;gap:6px;max-width:62%}
+.poster small{font-size:clamp(11px,1.3vw,14px);opacity:.8}
+.poster b{font-size:clamp(30px,5vw,58px);line-height:1;font-weight:800;letter-spacing:.01em}
+.poster em{font-style:normal;font-size:clamp(14px,1.8vw,20px);color:#bff4f3}
+.poster i{font-style:normal;font-weight:600;font-size:clamp(13px,1.5vw,17px);margin-top:6px}
+.thumb img.face{position:absolute;right:6%;top:50%;transform:translateY(-50%);width:34%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 25%;border-radius:50%;border:4px solid rgba(255,255,255,.85);transition:none}
+.thumb:hover img.face{transform:translateY(-50%)}
+.poster .play{left:6%;right:auto}
+.talk h3{font-size:24px;line-height:1.2;margin:0 0 8px}
+.meta{color:var(--soft);font-size:15px;margin:0 0 14px}
+.films{background:var(--band)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card h3{font-size:19px;line-height:1.3;margin:14px 0 6px}
+.card a.t{text-decoration:none}
+.card a.t:hover{color:var(--blue)}
+.more{margin-top:26px;font-weight:600}
+.more a{color:var(--blue)}
+.papers{display:grid;gap:18px}
+.paper{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:20px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.paper .yr{font-size:34px;font-weight:800;color:var(--teal);line-height:1}
+.paper h3{font-size:18px;line-height:1.35;margin:0 0 4px}
+.paper p{margin:0;color:var(--soft);font-size:15px}
+.paper .dls{display:flex;flex-direction:column;gap:4px;align-items:flex-end}.paper a.dl{color:var(--blue);font-weight:600;white-space:nowrap;padding:8px 0}.paper a.alt{font-size:14px;color:var(--soft);white-space:nowrap}
+footer{background:#171a3a;color:#cfd3f5;padding:40px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer a{color:#fff}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+@media(max-width:820px){.paper .dls{align-items:flex-start}.hero .wrap,.talk{grid-template-columns:minmax(0,1fr)}.hero .pic{max-width:360px}.grid{grid-template-columns:minmax(0,1fr)}.paper{grid-template-columns:minmax(0,1fr)}header nav{display:none}}
+@media(prefers-reduced-motion:reduce){.thumb img{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="img/logo.png" alt="NLP-T Vision – Therapy, Teaching, Training, Trauma research">
+  <nav><a href="#lecture">Lecture</a><a href="#films">Short films</a><a href="#research">Research</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>NLP for PTSD</h1>
+    <p>Thank you for joining my lecture at <strong>INNER FIRE – NLP in Working with War Trauma</strong>. Here are the recording, three short films and my research, in one place.</p>
+    <p class="who">Dr. Yfat Weinstein · Founder of NLP-T Vision · Therapist, teacher, trainer and trauma researcher</p>
+    <a class="btn" href="https://youtu.be/Qq_ILiUk60E?t=206">&#9654; Watch the lecture</a>
+  </div>
+  <div class="pic"><img src="img/portrait.jpg" alt="Dr. Yfat Weinstein"></div>
+</div></div>
+
+<section id="lecture"><div class="wrap">
+  <h2>The lecture</h2>
+  <p class="lead">Can NLP offer an effective treatment for post-traumatic stress, and how do we test it scientifically?</p>
+  <div class="talk">
+    <a class="thumb poster" href="https://youtu.be/Qq_ILiUk60E?t=206" aria-label="Watch the lecture"><span class="pt"><small>International online conference · December 2026</small><b>INNER FIRE</b><em>NLP in Working with War Trauma</em><i>Dr. Yfat Weinstein</i></span><img class="face" src="img/portrait.jpg" alt=""><span class="play"><span><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span></span></a>
+    <div>
+      <h3>INNER FIRE – NLP in Working with War Trauma</h3>
+      <p class="meta">International online conference, December 2026 · Recording from the organizers' channel · Starts at 3:26</p>
+      <p>Two studies: the Visual Swish technique for intrusive memories, and a full NLP treatment protocol for post-trauma, developed and tested scientifically.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="films" class="films"><div class="wrap">
+  <h2>Three short films</h2>
+  <p class="lead">Short explainers in English, with <strong>English</strong>, <strong>Ukrainian</strong> and <strong>Hebrew</strong> subtitles.</p>
+  <div class="grid" id="grid"></div>
+  <p class="more"><a href="https://www.youtube.com/playlist?list=PLSaQ7hnuYfZU">Watch all three as a playlist &rarr;</a></p>
+</div></section>
+
+<section id="research"><div class="wrap">
+  <h2>The research</h2>
+  <p class="lead">Both studies were carried out at the Sackler Faculty of Medicine, Tel Aviv University.</p>
+  <div class="papers" id="papers"></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div><strong style="color:#fff">Dr. Yfat Weinstein · NLP-T Vision</strong><br>Therapy · Teaching · Training · Trauma research</div>
+  <ul>
+    <li><a href="https://www.youtube.com/@DR-Yfat-weinstein">YouTube channel</a></li>
+  </ul>
+</div></footer>
+
+<script>
+{
+const films=[
+ {id:'ikBeP3quNAk',t:'How does the mechanism of intrusion manifest in PTSD, and how can we help people cope with it?'},
+ {id:'HsjSGnorb7I',t:'How can we best help people who have experienced trauma cope with traumatic memories?'},
+ {id:'SyKbsOtwnpc',t:'From Trauma to Post-Traumatic Growth (PTG)'}
+];
+const play='<span class="play"><span><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span></span>';
+document.getElementById('grid').innerHTML=films.map(f=>`<div class="card"><a class="thumb" href="https://youtu.be/${f.id}"><img src="img/${f.id}.jpg" alt="">${play}</a><h3><a class="t" href="https://youtu.be/${f.id}">${f.t}</a></h3></div>`).join('');
+const papers=[
+ {y:'2013',t:'Implementing the NLP “Visual Swish” technique to improve coping with severe mental images',d:'Experimental design study · Supervisors: Prof. Avi Bleich, Dr. Zohar Rubinstein',u:'papers/Weinstein_2013_Visual-Swish_thesis_EN.pdf'},
+ {y:'2020',t:'NLP treatment for women experiencing post-trauma due to traumatic childbirth (PPPTSD): evaluation of process and outcomes',d:'Mixed-method case study · Thesis for the degree Doctor of Philosophy',u:'papers/Weinstein_2020_PhD_PPPTSD_NLP_EN.pdf'}
+];
+document.getElementById('papers').innerHTML=papers.map(p=>`<div class="paper"><div class="yr">${p.y}</div><div><h3>${p.t}</h3><p>${p.d}</p></div><div class="dls"><a class="dl" href="${p.u}" download>Download PDF &rarr;</a>${p.he?`<a class="alt" href="${p.he}" download>Hebrew version (PDF)</a>`:''}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
